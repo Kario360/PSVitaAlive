@@ -13,8 +13,8 @@
     "animation",
     "streaming"
   ],
-  "v": "0.7.3",
-  "vd": "2026-12-14",
+  "v": "0.8.4",
+  "vd": "2026-12-15",
   "req": "Homebrew-enabled PS Vita and VitaShell for installation. Internet connection for browsing and streaming; sufficient storage for downloads. No separate metadata key file is required.",
   "sz": 5561276,
   "st": "Verified",
@@ -22,10 +22,15 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Kario360/Movie-TV-Vita/releases/download/v0.7.3/MovieTV-Vita-0.7.3.vpk",
+      "u": "https://github.com/Kario360/Movie-TV-Vita/releases/download/v0.8.4/MovieTV-Vita-0.8.4.vpk",
       "sz": 5561276,
       "rec": true
     }
   ],
-  "ic": "https://github.com/Kario360/Movie-TV-Vita/releases/download/v0.7.3/icon0.png"
+  "ic": "https://github.com/Kario360/Movie-TV-Vita/releases/download/v0.7.3/icon0.png",
+  "ss": [
+    "https://user76006.na.imgto.link/public/20261215/70cacedac1fde4a1f0cda9b2-2026-12-15-084353.avif",
+    "https://user76006.na.imgto.link/public/20261215/487dfad34fa4955f6ccf252b-2026-12-15-084409.avif",
+    "https://user76006.na.imgto.link/public/20261215/24f76c3a99b7af56191c57da-2026-12-15-085100.avif"
+  ]
 }
